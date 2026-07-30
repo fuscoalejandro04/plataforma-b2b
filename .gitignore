@@ -1,1 +1,19 @@
 
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Variables de entorno (¡CRÍTICO!)
+.env
+
+# Caché de Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Archivos de datos locales
+*.csv
+*.xlsx
+*.json
+!data/ejemplo_estructura.csv  # Puedes subir un CSV vacío de muestra si quieres
